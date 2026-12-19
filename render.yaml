@@ -1,0 +1,27 @@
+services:
+  - type: web
+    name: buff-tim
+    runtime: node
+    plan: free
+    buildCommand: npm install
+    startCommand: npm start
+    healthCheckPath: /api/data
+    envVars:
+      - key: NODE_VERSION
+        value: 20
+      - key: ADMIN_KEY
+        generateValue: true
+      - key: BRAND
+        value: V.Hiệp
+      - key: TELEGRAM_URL
+        sync: false
+      - key: ZALO_URL
+        sync: false
+      - key: BANK_NAME
+        sync: false
+      - key: BANK_ACCOUNT
+        sync: false
+      - key: BANK_OWNER
+        sync: false
+      - key: BANK_NOTE
+        sync: false
